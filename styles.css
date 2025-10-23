@@ -1,0 +1,257 @@
+:root {
+  --bg: #f3f6fb;
+  --text: #14213d;
+  --accent: #fca311;
+  --accent-dark: #e38c05;
+  --panel: #ffffff;
+  --muted: #6c7a89;
+  --success: #1abc9c;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.page-header {
+  background: linear-gradient(120deg, #14213d 0%, #27496d 50%, #14213d 100%);
+  color: white;
+  padding: 3rem 0;
+  box-shadow: 0 4px 20px rgba(20, 33, 61, 0.3);
+}
+
+.inner {
+  width: min(960px, 92vw);
+  margin: 0 auto;
+}
+
+.page-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2.4rem, 4vw, 3rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.page-header p {
+  margin: 0;
+  max-width: 40ch;
+  font-size: 1.05rem;
+}
+
+main {
+  display: grid;
+  gap: 2rem;
+  margin: -2rem auto 4rem;
+}
+
+.panel {
+  background: var(--panel);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 18px 40px rgba(20, 33, 61, 0.08);
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-bottom: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.form-field span,
+.form-field legend {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.form-field select,
+.form-field input {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(20, 33, 61, 0.15);
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field select:focus,
+.form-field input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(252, 163, 17, 0.3);
+}
+
+fieldset.form-field {
+  border: 1px solid rgba(20, 33, 61, 0.15);
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 0.75rem;
+}
+
+.checkbox input[type='checkbox'] {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--accent);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2.5rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(252, 163, 17, 0.25);
+  background: var(--accent-dark);
+}
+
+.cta:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.plan-result {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.plan-result h3 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.plan-result ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.plan-result li {
+  margin-bottom: 0.75rem;
+}
+
+.session {
+  padding: 1.25rem 1.5rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(252, 163, 17, 0.08), rgba(20, 33, 61, 0.05));
+  border: 1px solid rgba(20, 33, 61, 0.08);
+}
+
+.session + .session {
+  margin-top: 1.2rem;
+}
+
+.session p {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+}
+
+.tips {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: rgba(20, 33, 61, 0.05);
+}
+
+.tips h4 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.tips ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.tips li {
+  margin-bottom: 0.5rem;
+}
+
+.goal {
+  margin: 0;
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: rgba(26, 188, 156, 0.15);
+  color: var(--success);
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.highlight {
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.page-footer {
+  background: #0b1c33;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.5rem;
+  }
+
+  fieldset.form-field {
+    padding: 1.25rem;
+  }
+
+  .cta {
+    width: 100%;
+  }
+}
