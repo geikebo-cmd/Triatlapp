@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Triatlapp – Din personlige treningsøkt</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="inner">
+      <h1>Triatlapp</h1>
+      <p>Skreddersy en treningsøkt for triatleter basert på dagsform, utstyr og mål.</p>
+    </div>
+  </header>
+
+  <main class="inner">
+    <section class="panel">
+      <h2>Fortell oss litt om deg</h2>
+      <form id="training-form" novalidate>
+        <div class="form-grid">
+          <label class="form-field">
+            <span>Nivå</span>
+            <select name="level" required>
+              <option value="beginner">Nybegynner</option>
+              <option value="intermediate" selected>Erfaren</option>
+              <option value="advanced">Avansert</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            <span>Dagsform</span>
+            <select name="energy" required>
+              <option value="low">Lav – trenger en snill økt</option>
+              <option value="medium" selected>OK – klar for solid trening</option>
+              <option value="high">Høy – klar for å presse litt ekstra</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            <span>Tilgjengelig treningstid i dag</span>
+            <select name="time" required>
+              <option value="30">30 minutter</option>
+              <option value="45" selected>45 minutter</option>
+              <option value="60">60 minutter</option>
+              <option value="75">75 minutter</option>
+              <option value="90">90 minutter</option>
+            </select>
+          </label>
+
+          <label class="form-field">
+            <span>Dagens fokus</span>
+            <select name="focus" required>
+              <option value="endurance" selected>Utholdenhet</option>
+              <option value="tempo">Tempo/terskel</option>
+              <option value="technique">Teknikk og effektivitet</option>
+              <option value="recovery">Rolig restitusjon</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset class="form-field">
+          <legend>Hvilket utstyr/tilgang har du i dag?</legend>
+          <label class="checkbox">
+            <input type="checkbox" name="swim" value="yes" />
+            <span>Basseng eller åpent vann</span>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="bike" value="yes" />
+            <span>Sykkel eller rulle</span>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="run" value="yes" />
+            <span>Mulighet til å løpe ute</span>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="gym" value="yes" />
+            <span>Tilgang til treningssenter/vektrom</span>
+          </label>
+        </fieldset>
+
+        <label class="form-field">
+          <span>Eventuelt mål eller konkurransehorisont</span>
+          <input type="text" name="goal" placeholder="For eksempel: Sprint i juni, Ironman i september" />
+        </label>
+
+        <button type="submit" class="cta">Lag forslag</button>
+      </form>
+    </section>
+
+    <section class="panel" aria-live="polite">
+      <h2>Forslag til økt</h2>
+      <div id="plan-result" class="plan-result">
+        <p>Fyll ut skjemaet for å få dagens anbefaling.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="inner">
+      <p>&copy; 2024 Triatlapp – Bygget for triatleter som vil trene smart.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
